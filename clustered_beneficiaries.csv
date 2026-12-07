@@ -1,0 +1,11 @@
+beneficiary_id,age,annual_income,state,business_type,experience_years,business_size,funding_required,location_type,cluster
+B001,25,150000,Punjab,Manufacturing,2,Small,200000,Rural,4
+B002,32,180000,Punjab,Retail,3,Small,150000,Rural,0
+B003,28,300000,Haryana,Agriculture,4,Medium,300000,Urban,2
+B004,35,160000,Punjab,Manufacturing,5,Small,250000,Rural,0
+B005,40,500000,Delhi,Technology,8,Medium,500000,Urban,3
+B006,29,220000,Haryana,Retail,3,Small,180000,Rural,0
+B007,45,400000,Punjab,Manufacturing,10,Medium,400000,Urban,1
+B008,26,130000,Rajasthan,Agriculture,2,Small,120000,Rural,4
+B009,38,350000,Delhi,Technology,6,Medium,350000,Urban,3
+B010,31,190000,Punjab,Retail,4,Small,160000,Rural,0

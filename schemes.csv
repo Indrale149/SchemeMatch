@@ -1,0 +1,4 @@
+scheme_id,scheme_name,description,min_age,max_age,max_annual_income,eligible_business_types,eligible_location_types,min_experience_years,max_funding_amount
+S001,Startup Support Fund,Support for small businesses,18,40,300000,Manufacturing|Technology|Retail,Rural|Urban,0,300000
+S002,Rural Business Development Fund,Support for rural entrepreneurs,21,50,250000,Manufacturing|Agriculture|Retail,Rural,1,200000
+S003,Women Enterprise Growth Fund,Support for women-owned enterprises,18,45,400000,Manufacturing|Retail|Technology,Rural|Urban,2,500000
